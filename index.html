@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>REM VENDAS | Loja Digital</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+    <header class="header">
+
+        <h1>REM <span>VENDAS</span></h1>
+
+        <nav>
+            <a href="#inicio">Início</a>
+            <a href="#produtos">Produtos</a>
+            <a href="#sobre">Sobre</a>
+        </nav>
+
+        <button class="cart" onclick="abrirCarrinho()">
+            🛒 Carrinho (<span id="quantidade">0</span>)
+        </button>
+
+    </header>
+
+    <main>
+
+        <!-- BANNER PRINCIPAL -->
+        <section class="hero" id="inicio">
+
+            <p class="tag">SUA LOJA DIGITAL GAMER</p>
+
+            <h2>SEU UNIVERSO <span>GAMER</span></h2>
+
+            <p>
+                Guias, artes e conteúdos digitais originais
+                para quem ama o universo gamer.
+            </p>
+
+            <a href="#produtos" class="button">
+                EXPLORAR PRODUTOS
+            </a>
+
+        </section>
+
+        <!-- PRODUTOS -->
+        <section class="products" id="produtos">
+
+            <h2>Produtos em destaque</h2>
+
+            <div class="product-grid" id="listaProdutos"></div>
+
+        </section>
+
+        <!-- DETALHES DO PRODUTO -->
+        <section
+            id="detalhesProduto"
+            class="product-details"
+            style="display: none;"
+        >
+
+            <button onclick="voltarProdutos()">
+                ← Voltar aos produtos
+            </button>
+
+            <div id="conteudoDetalhes"></div>
+
+        </section>
+<section id="pedidoConfirmado" class="confirmacao" style="display: none;">
+    <div class="confirmacao-card">
+        <h2>🎉 Pedido recebido!</h2>
+        <p>Seu pedido de demonstração foi registrado.</p>
+
+        <div id="resumoPedido"></div>
+
+        <h3 id="totalPedido"></h3>
+
+        <p class="aviso">
+            Esta é uma demonstração. Nenhum pagamento foi realizado.
+        </p>
+
+        <button onclick="voltarLoja()">Voltar à loja</button>
+    </div>
+</section>
+        <!-- SOBRE A LOJA -->
+        <section class="about" id="sobre">
+
+            <h2>Sobre a REM VENDAS</h2>
+
+            <p>
+                A REM VENDAS é uma loja digital dedicada
+                a oferecer conteúdos criativos e originais
+                para o universo gamer.
+            </p>
+
+        </section>
+
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer>
+
+        <p>© 2026 REM VENDAS. Todos os direitos reservados.</p>
+
+    </footer>
+
+    <!-- CARRINHO -->
+    <div class="modal" id="modalCarrinho">
+
+        <div class="modal-content">
+
+            <button
+                class="close"
+                onclick="fecharCarrinho()"
+            >
+                ✕
+            </button>
+
+            <h2>Meu carrinho</h2>
+
+            <div id="itensCarrinho"></div>
+
+            <h3>
+                Total:
+                <span id="total">R$ 0,00</span>
+            </h3>
+
+            <button onclick="finalizarPedido()">
+                Finalizar pedido
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>
